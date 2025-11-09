@@ -1,5 +1,19 @@
 // ===== Smooth Scroll Animation =====
 window.addEventListener("scroll", reveal);
+const downloadBtn = document.getElementById("download-cv");
+if (downloadBtn) {
+  downloadBtn.addEventListener("click", function (e) {
+    e.preventDefault();
+    // view the pdf in same tab 
+    window.open("./src/Prasad_Wadikar_Resume.pdf", "_blank");
+
+
+    // const link = document.createElement("a");
+    // link.href = "./src/Prasad_Wadikar_Resume.pdf"; // Update with the actual path to your CV
+    // link.download = "Prasad_Wadikar_Resume.pdf";
+    // link.click();
+  });
+}
 
 function reveal() {
   const reveals = document.querySelectorAll("section");
